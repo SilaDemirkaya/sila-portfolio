@@ -56,6 +56,17 @@ export const experience = [
       "Built responsive components and improved performance with best-practice UX.",
     ],
   },
+  {
+    role: "Sales Associate (Full-Time)",
+    org: "Sporting Life",
+    place: "Calgary, AB",
+    timeframe: "Oct 2025 – Present",
+    bullets: [
+      "Help customers and solve their problems in a fast-paced store while managing several priorities.",
+      "Learn new products quickly so customers get accurate answers.",
+      "Work with team members to give customers fast, friendly service.",
+    ],
+  },
 ];
 
 export const skills: Record<string, string[]> = {
