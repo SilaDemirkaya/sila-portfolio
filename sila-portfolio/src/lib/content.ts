@@ -35,22 +35,22 @@ export const projects = [
 
 export const experience = [
   {
-    role: "Computer Engineer Project Manager",
+    role: "Full-Stack Software Developer",
     org: "The Foundation of the Energy Collective (FEC)",
     place: "Calgary, AB",
-    timeframe: "May 2025 – Present",
+    timeframe: "May 2025 – Aug 2025",
     bullets: [
-      "Built FEC's website with donation portal and project showcase.",
-      "Admin panel with role-based access via Keycloak + Firebase.",
-      "Integrated Stripe donations; spam-protected forms (reCAPTCHA + Nodemailer).",
-      "Full-stack delivery with Next.js, Node.js, PostgreSQL, Prisma ORM.",
+      "Built product pages and a shopping cart with Next.js, React and TypeScript.",
+      "Built an admin panel with Keycloak login and user roles.",
+      "Set up the product database with PostgreSQL and Prisma ORM.",
+      "Worked with about 7 developers using GitHub branches and pull requests.",
     ],
   },
   {
-    role: "Web Developer (Freelance)",
+    role: "Web Developer (Volunteer)",
     org: "BIOCCM (bioccms.ca)",
     place: "Calgary, AB",
-    timeframe: "Apr 2025 – Present",
+    timeframe: "Apr 2025 – Nov 2025",
     bullets: [
       "Redesigned and modernized layouts, color systems, and visuals.",
       "Built responsive components and improved performance with best-practice UX.",
