@@ -57,11 +57,12 @@ export const experience = [
     ],
   },
   {
-    role: "Sales Associate, Softgoods Department Lead (Full-Time)",
+    role: "Softgoods Department Lead (Full-Time)",
     org: "Sporting Life",
     place: "Calgary, AB",
     timeframe: "Oct 2025 – Present",
     bullets: [
+      "Promoted from Sales Associate (Oct 2025) to Softgoods Department Lead (Jul 2026).",
       "Lead the Softgoods department under the store manager, and run it when the manager is away.",
       "Plan daily tasks and floor set-up, and train new team members on products and store processes.",
       "Help customers and solve their problems in a fast-paced store while managing several priorities.",
