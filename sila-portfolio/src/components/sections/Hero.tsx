@@ -20,7 +20,6 @@ export default function Hero() {
 
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <a href="#projects" className="btn">See Projects</a>
-        <a href="/SilaDemirkayaResumeJuly.pdf" className="btn-outline">View Resume</a>
       </div>
     </section>
   );
